@@ -1,0 +1,5 @@
+# macOS clutter
+.DS_Store
+
+# Your own documents and results: keep them in private/ so they stay out of git
+private/
